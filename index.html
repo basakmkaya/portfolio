@@ -763,7 +763,7 @@ END AS lead_status</pre>
     <h3 class="sec rv">One Has the <span class="o">Pitch.</span> One Has the <span class="o">Trend.</span></h3>
     <div class="pair2">
       <div class="dcol rv">
-        <div class="phone"><video src="images/ad-1.mp4" muted loop autoplay playsinline preload="metadata" aria-label="Duolingo performance ad, shortened clip"></video></div>
+        <div class="phone"><video src="ad-1.mp4" muted loop autoplay playsinline preload="metadata" aria-label="Duolingo performance ad, shortened clip"></video></div>
         <p class="vcap">Source: Meta Ad Library, © Duolingo. Clip shortened.</p>
         <h4>Performance Ad, TR</h4>
         <div class="facts">
@@ -775,7 +775,7 @@ END AS lead_status</pre>
         <div class="score" data-score="Hook:2,Product shown:5,Call to action:5,Reason to return:1,Shareability:2"></div>
       </div>
       <div class="dcol rv">
-        <div class="phone"><video class="cv2" src="images/ad-2.mp4" muted loop autoplay playsinline preload="metadata" aria-label="Duolingo Türkiye TikTok, streak reactions"></video></div>
+        <div class="phone"><video class="cv2" src="ad-2.mp4" muted loop autoplay playsinline preload="metadata" aria-label="Duolingo Türkiye TikTok, streak reactions"></video></div>
         <p class="vcap">Source: Duolingo Türkiye, TikTok, © Duolingo.</p>
         <h4>Streak Reactions · TikTok</h4>
         <div class="facts">
@@ -858,7 +858,7 @@ var IO='IntersectionObserver' in window;
 var NS='http://www.w3.org/2000/svg';
 function inView(el){var r=el.getBoundingClientRect();return r.top<window.innerHeight&&r.bottom>0}
 
-/* image slots: load from the images/ folder by fixed name, click = temporary preview */
+/* image slots: load from the  folder by fixed name, click = temporary preview */
 var SLOTNAMES={'Add frame A1':'a-1','Add frame A2':'a-2','Add frame A3':'a-3','Add frame A4':'a-4','Add frame A5':'a-5','Add frame B1':'b-1','Add frame B2':'b-2','Add frame B3':'b-3','Add frame B4':'b-4','Add frame B5':'b-5','Add your photo':'photo-about','Add a photo':'photo-closing','Add SQL logo':'logo-sql','Add Power BI logo':'logo-power-bi','Add Excel logo':'logo-excel','Add Salesforce logo':'logo-salesforce','Add Google Ads logo':'logo-google-ads','Add Canva logo':'logo-canva','Add Meta Ads logo':'logo-meta-ads','Add Miro logo':'logo-miro','Add company logo':'logo-pmi','Add Duolingo logo':'logo-duolingo','Add ad 1 screenshot':'ad-1','Add ad 2 screenshot':'ad-2'};
 (function(){
   var ph=document.querySelectorAll('.slot.photo[aria-label="Add your photo"]');
@@ -866,10 +866,10 @@ var SLOTNAMES={'Add frame A1':'a-1','Add frame A2':'a-2','Add frame A3':'a-3','A
     var n=SLOTNAMES[s.getAttribute('aria-label')];
     if(!n)return;
     var exts=['jpg','png','jpeg','webp','svg'],k=0;
-    var sm=s.querySelector('.hint small');if(sm)sm.textContent='images/'+n+'.jpg';
+    var sm=s.querySelector('.hint small');if(sm)sm.textContent=''+n+'.jpg';
     function tryNext(){
       if(k>=exts.length)return;
-      var src='images/'+n+'.'+exts[k++],im=new Image();
+      var src=''+n+'.'+exts[k++],im=new Image();
       im.onload=function(){
         var old=s.querySelector('img');if(old)old.remove();
         im.alt='';s.insertBefore(im,s.firstChild);s.classList.add('has');s.dataset.fixed='1';
