@@ -1,0 +1,9 @@
+Bu klasordeki dosyalarin hepsi hazir. Dosya adlarini degistirme (kucuk harf, bosluk yok).
+Yeni gorsel eklemek istersen ayni adla uzerine yaz (jpg, png, jpeg, webp veya svg olabilir).
+
+Videolar:   ad-1.mp4, ad-2.mp4
+Fotograflar: photo-about, photo-closing
+Logolar:    logo-sql, logo-power-bi, logo-excel, logo-salesforce, logo-google-ads, logo-meta-ads, logo-miro, logo-canva
+Storyboard: a-1 ... a-5 (Fikir A: The CV Line), b-1 ... b-5 (Fikir B: Monday, Cancelled)
+
+Bu dosyayi silebilirsin, site icin gerekli degil.
